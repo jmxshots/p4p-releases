@@ -12,9 +12,9 @@ Every setup is signed by pro4dynamix GmbH. Windows shows the signer before the s
 <!-- P4P-Typst-Renderer-Setup:start -->
 ## P4P Typst Renderer
 
-Version 0.2.0: [P4P-Typst-Renderer-Setup-0.2.0.exe](https://github.com/jmxshots/p4p-releases/releases/download/P4P-Typst-Renderer-Setup-v0.2.0/P4P-Typst-Renderer-Setup-0.2.0.exe)
+Version 0.2.1: [P4P-Typst-Renderer-Setup-0.2.1.exe](https://github.com/jmxshots/p4p-releases/releases/download/P4P-Typst-Renderer-Setup-v0.2.1/P4P-Typst-Renderer-Setup-0.2.1.exe)
 
-SHA-256: `d018ab69877a82b14b47b5605cca3af5bf41d75b98b66edacee8093759deebe0`
+SHA-256: `adc2024636b0613ef5101f6d0ec290db8f472b20d348c1da2d76339b80c7bcc4`
 <!-- P4P-Typst-Renderer-Setup:end -->
 
 <!-- P4P-Design-Service-Setup:start -->
